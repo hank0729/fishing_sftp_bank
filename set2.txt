@@ -1,0 +1,8 @@
+New-NetFirewallRule `
+    -Name "SFTP-BANK-22" `
+    -DisplayName "Bank SFTP TCP 22" `
+    -Direction Inbound `
+    -Protocol TCP `
+    -LocalPort 22 `
+    -RemoteAddress 203.0.113.10 `
+    -Action Allow
